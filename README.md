@@ -4,7 +4,9 @@ QuPath pipeline for quantifying loss of tissue integrity in pancreatic tissue us
 ---
 
 ## Overview
-This pipeline quantifies regional loss of tissue integrity in pancreatic parenchyma using a superpixel-based approach implemented in open-source software [QuPath](https://qupath.github.io/).
+This pipeline quantifies loss of tissue integrity in pancreatic parenchyma using a superpixel-based approach to detect acinar clusters and machine learning to classify them into `loss-integrity` vs `non-loss-integrity` – implemented in open-source software [QuPath](https://qupath.github.io/).
+
+You can find all the QuPath projects with associated classifiers and scripts in the `qupath_projects` folder of this repository. 
 
 Because of stark batch-to-batch variability in staining and imaging, a **separate classifier was trained for each batch**, so each batch lives in its own QuPath project (see [Repository structure](#repository-structure)).
 
@@ -83,6 +85,6 @@ Script 2 does not detect tissue or set channel names, so it must be run after sc
 ---
 
 ## Contact
-Developed by Sara Salgueiro Torres for Rute Ferreira (Malanchi lab)
-Image Analysis Group, CALM STP, Francis Crick Institute  
+Developed by Sara Salgueiro Torres for Rute Ferreira (Malanchi lab) <br>
+_Image Analysis Group, CALM STP, Francis Crick Institute_  
 QuPath scripts last updated: May 2026
