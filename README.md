@@ -1,8 +1,6 @@
 # pancreatic-tissue-integrity-qupath
 QuPath pipeline for quantifying loss of tissue integrity in pancreatic tissue using superpixels and fluorescence markers (DAPI, Amylase, CK19).
 
-> ⚠️ **WORK IN PROGRESS** 
-
 ---
 
 ## Overview
@@ -30,19 +28,15 @@ Images are stored on our internal OMERO server and accessed through QuPath via t
 4. Intensity feature extraction per superpixel
 5. Object classification into integrity classes
 
-Steps 1-2 are detailed under [Tissue detection script](#tissue-detection-script).
+**Notes**:
+- Change the classifier name in `createAnnotationsFromPixelClassifier` to match the batch being run (e.g., `parenchyma_tissue_pc_batch1` for batch 1).
+- The script removes all existing annotations at the start; do not run it on images with manual annotations you want to keep!
 
 ## Repository structure
 
 | Folder | Description |
 |---|---|
-| `qupath_2OC_batch1/` | Batch 1. Pixel classifier: `parenchyma_tissue_pc_batch1` |
-| `qupath_2OC_batch2/` | Batch 2. Pixel classifier: `[classifier name]` |
-| `qupath_2OC_batch3_L1/` | Batch 3, [L1: describe] |
-| `qupath_2OC_batch3_L1_slim/` | Batch 3, L1, reduced version ([describe what was slimmed]) |
-| `qupath_2OC_batch3_L2/` | Batch 3, [L2: describe] |
-| `qupath_batch2_mannual_tissue_males_FirstRun/` | Batch 2, males only: manual tissue annotation experiment (first run) |
-| `qupath_batch2_mannual_tissue_males_SecondRun/` | As above, second run ([what changed]) |
+TBD
 
 > The two `batch2_mannual_*` projects were an experiment: batch 2 was split into separate projects to test whether results would differ in first vs second run of the experiment.
 
@@ -52,6 +46,7 @@ Each project folder contains the QuPath project file (`project.qpproj`), the tra
 - QuPath (version 0.6+)
 - OMERO – images used are stored in our Crick OMERO server.
 
+---
 
 ## Contact
 Developed for Rute Ferreira (Malanchi lab) by Sara Salgueiro Torres
