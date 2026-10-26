@@ -1,0 +1,226 @@
+{
+  "version": "0.6.0",
+  "createTimestamp": 1777557515277,
+  "modifyTimestamp": 1777557515277,
+  "uri": "file:/data/rute-sara-pancreatic-integrity/qupath_2OC_batch3_L2/project.qpproj",
+  "lastID": 7,
+  "images": [
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438897",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "ferreir"
+        ]
+      },
+      "entryID": 1,
+      "randomizedName": "15c90b17-4836-44c2-8d1f-0636f40cc9f6",
+      "imageName": "RF03_26_STMN_L2_10_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14025",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_STMN_L2_10/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438901",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "ferreir"
+        ]
+      },
+      "entryID": 2,
+      "randomizedName": "1ab74571-2586-4a89-87f3-adf18a656682",
+      "imageName": "RF03_26_STMN_L2_11_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14026",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_STMN_L2_11/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438905",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "ferreir"
+        ]
+      },
+      "entryID": 3,
+      "randomizedName": "71e479c5-bcc9-428a-8a94-713d6f9de8cc",
+      "imageName": "RF03_26_STMN_L2_12_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14027",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_STMN_L2_12/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438909",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "ferreir"
+        ]
+      },
+      "entryID": 4,
+      "randomizedName": "734a4fd8-2bc3-4cbb-a491-94b01dcf9d97",
+      "imageName": "RF03_26_STMN_L2_13_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14028",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_STMN_L2_13/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438913",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "ferreir"
+        ]
+      },
+      "entryID": 5,
+      "randomizedName": "bedf56d4-e97d-467e-80e8-0a3c11c93fc7",
+      "imageName": "RF03_26_STMN_L2_14_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14029",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_STMN_L2_14/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438917",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "ferreir"
+        ]
+      },
+      "entryID": 6,
+      "randomizedName": "3a57c503-6b4e-497b-a5f4-ee4557a96ada",
+      "imageName": "RF03_26_STMN_L2_15_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14030",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_STMN_L2_15/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438921",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "ferreir"
+        ]
+      },
+      "entryID": 7,
+      "randomizedName": "4a3bc60b-2f07-4613-b651-75505431a93f",
+      "imageName": "RF03_26_STMN_L2_16_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14031",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_STMN_L2_16/Scan1"
+      },
+      "tags": []
+    }
+  ]
+}

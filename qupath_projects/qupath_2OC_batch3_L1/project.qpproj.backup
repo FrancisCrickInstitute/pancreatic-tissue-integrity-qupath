@@ -1,0 +1,1352 @@
+{
+  "version": "0.6.0",
+  "createTimestamp": 1777555598887,
+  "modifyTimestamp": 1777555598887,
+  "uri": "file:/data/rute-sara-pancreatic-integrity/QP_final_batch_runs/qupath_2OC_batch3_L1/project.qpproj",
+  "lastID": 12,
+  "images": [
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438801",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_06_KI67_L1_8_Scan1.qptiff [resolution #1]",
+          "width": 32640,
+          "height": 33120,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 32640,
+              "height": 33120
+            },
+            {
+              "downsample": 2.0,
+              "width": 16320,
+              "height": 16560
+            },
+            {
+              "downsample": 4.0,
+              "width": 8160,
+              "height": 8280
+            },
+            {
+              "downsample": 8.0,
+              "width": 4080,
+              "height": 4140
+            },
+            {
+              "downsample": 16.0,
+              "width": 2040,
+              "height": 2070
+            },
+            {
+              "downsample": 32.0,
+              "width": 1020,
+              "height": 1035
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -65536
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 1,
+      "randomizedName": "36e30d81-e7bf-4ec8-b498-78af9468416d",
+      "imageName": "RF03_06_KI67_L1_8_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14001",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_06_KI67_L1_8/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438805",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_10_Scan1.qptiff [resolution #1]",
+          "width": 34560,
+          "height": 38880,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 34560,
+              "height": 38880
+            },
+            {
+              "downsample": 2.0,
+              "width": 17280,
+              "height": 19440
+            },
+            {
+              "downsample": 4.0,
+              "width": 8640,
+              "height": 9720
+            },
+            {
+              "downsample": 8.0,
+              "width": 4320,
+              "height": 4860
+            },
+            {
+              "downsample": 16.0,
+              "width": 2160,
+              "height": 2430
+            },
+            {
+              "downsample": 32.0,
+              "width": 1080,
+              "height": 1215
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 2,
+      "randomizedName": "e8fb2112-a910-4590-a89f-210c7d234783",
+      "imageName": "RF03_26_KI67_L1_10_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14002",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_10/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438809",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_11_Scan1.qptiff [resolution #1]",
+          "width": 34560,
+          "height": 31680,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 34560,
+              "height": 31680
+            },
+            {
+              "downsample": 2.0,
+              "width": 17280,
+              "height": 15840
+            },
+            {
+              "downsample": 4.0,
+              "width": 8640,
+              "height": 7920
+            },
+            {
+              "downsample": 8.0,
+              "width": 4320,
+              "height": 3960
+            },
+            {
+              "downsample": 16.0,
+              "width": 2160,
+              "height": 1980
+            },
+            {
+              "downsample": 32.0,
+              "width": 1080,
+              "height": 990
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -65536
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 3,
+      "randomizedName": "3f1b685d-a15d-435d-95ef-c199cfe0edb5",
+      "imageName": "RF03_26_KI67_L1_11_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14003",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_11/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438813",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_12_Scan1.qptiff [resolution #1]",
+          "width": 30720,
+          "height": 30240,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 30720,
+              "height": 30240
+            },
+            {
+              "downsample": 2.0,
+              "width": 15360,
+              "height": 15120
+            },
+            {
+              "downsample": 4.0,
+              "width": 7680,
+              "height": 7560
+            },
+            {
+              "downsample": 8.0,
+              "width": 3840,
+              "height": 3780
+            },
+            {
+              "downsample": 16.0,
+              "width": 1920,
+              "height": 1890
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 4,
+      "randomizedName": "eb23113b-fcf4-4bd0-a1d9-16c23345227c",
+      "imageName": "RF03_26_KI67_L1_12_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14004",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_12/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438817",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_13_Scan1.qptiff [resolution #1]",
+          "width": 30720,
+          "height": 30240,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 30720,
+              "height": 30240
+            },
+            {
+              "downsample": 2.0,
+              "width": 15360,
+              "height": 15120
+            },
+            {
+              "downsample": 4.0,
+              "width": 7680,
+              "height": 7560
+            },
+            {
+              "downsample": 8.0,
+              "width": 3840,
+              "height": 3780
+            },
+            {
+              "downsample": 16.0,
+              "width": 1920,
+              "height": 1890
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 5,
+      "randomizedName": "1ea17483-bd0c-4f20-b00e-c41d6de034ec",
+      "imageName": "RF03_26_KI67_L1_13_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14005",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_13/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438821",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_14_Scan1.qptiff [resolution #1]",
+          "width": 28800,
+          "height": 33120,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 28800,
+              "height": 33120
+            },
+            {
+              "downsample": 2.0,
+              "width": 14400,
+              "height": 16560
+            },
+            {
+              "downsample": 4.0,
+              "width": 7200,
+              "height": 8280
+            },
+            {
+              "downsample": 8.0,
+              "width": 3600,
+              "height": 4140
+            },
+            {
+              "downsample": 16.0,
+              "width": 1800,
+              "height": 2070
+            },
+            {
+              "downsample": 32.0,
+              "width": 900,
+              "height": 1035
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 6,
+      "randomizedName": "5d564ce0-6a2d-4645-8a66-a309e5f217f2",
+      "imageName": "RF03_26_KI67_L1_14_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14006",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_14/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438825",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_15_Scan1.qptiff [resolution #1]",
+          "width": 34560,
+          "height": 38880,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 34560,
+              "height": 38880
+            },
+            {
+              "downsample": 2.0,
+              "width": 17280,
+              "height": 19440
+            },
+            {
+              "downsample": 4.0,
+              "width": 8640,
+              "height": 9720
+            },
+            {
+              "downsample": 8.0,
+              "width": 4320,
+              "height": 4860
+            },
+            {
+              "downsample": 16.0,
+              "width": 2160,
+              "height": 2430
+            },
+            {
+              "downsample": 32.0,
+              "width": 1080,
+              "height": 1215
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 7,
+      "randomizedName": "5fcf0d3d-9368-47a9-83ae-f7ca55542df1",
+      "imageName": "RF03_26_KI67_L1_15_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14007",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_15/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438829",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_16_Scan1.qptiff [resolution #1]",
+          "width": 34560,
+          "height": 27360,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 34560,
+              "height": 27360
+            },
+            {
+              "downsample": 2.0,
+              "width": 17280,
+              "height": 13680
+            },
+            {
+              "downsample": 4.0,
+              "width": 8640,
+              "height": 6840
+            },
+            {
+              "downsample": 8.0,
+              "width": 4320,
+              "height": 3420
+            },
+            {
+              "downsample": 16.0,
+              "width": 2160,
+              "height": 1710
+            },
+            {
+              "downsample": 32.0,
+              "width": 1080,
+              "height": 855
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 8,
+      "randomizedName": "3d315fed-eaf7-40b2-83d5-343f00df1c23",
+      "imageName": "RF03_26_KI67_L1_16_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14008",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_16/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438833",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_5_Scan1.qptiff [resolution #1]",
+          "width": 28800,
+          "height": 30240,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 28800,
+              "height": 30240
+            },
+            {
+              "downsample": 2.0,
+              "width": 14400,
+              "height": 15120
+            },
+            {
+              "downsample": 4.0,
+              "width": 7200,
+              "height": 7560
+            },
+            {
+              "downsample": 8.0,
+              "width": 3600,
+              "height": 3780
+            },
+            {
+              "downsample": 16.0,
+              "width": 1800,
+              "height": 1890
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 9,
+      "randomizedName": "01e6c94a-ac9b-46cb-8d05-e165f9bcdc3a",
+      "imageName": "RF03_26_KI67_L1_5_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14009",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_5/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438837",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_6_Scan1.qptiff [resolution #1]",
+          "width": 23040,
+          "height": 38880,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 23040,
+              "height": 38880
+            },
+            {
+              "downsample": 2.0,
+              "width": 11520,
+              "height": 19440
+            },
+            {
+              "downsample": 4.0,
+              "width": 5760,
+              "height": 9720
+            },
+            {
+              "downsample": 8.0,
+              "width": 2880,
+              "height": 4860
+            },
+            {
+              "downsample": 16.0,
+              "width": 1440,
+              "height": 2430
+            },
+            {
+              "downsample": 32.0,
+              "width": 720,
+              "height": 1215
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -65536
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 10,
+      "randomizedName": "5e5e7bf7-a345-40ff-b735-0f93da519e7d",
+      "imageName": "RF03_26_KI67_L1_6_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14010",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_6/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438841",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_7_Scan1.qptiff [resolution #1]",
+          "width": 30720,
+          "height": 25920,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 30720,
+              "height": 25920
+            },
+            {
+              "downsample": 2.0,
+              "width": 15360,
+              "height": 12960
+            },
+            {
+              "downsample": 4.0,
+              "width": 7680,
+              "height": 6480
+            },
+            {
+              "downsample": 8.0,
+              "width": 3840,
+              "height": 3240
+            },
+            {
+              "downsample": 16.0,
+              "width": 1920,
+              "height": 1620
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -65536
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 11,
+      "randomizedName": "ff550b1a-dee5-40c0-bd84-30d864d04846",
+      "imageName": "RF03_26_KI67_L1_7_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14011",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_7/Scan1"
+      },
+      "tags": []
+    },
+    {
+      "serverBuilder": {
+        "builderType": "uri",
+        "providerClassName": "qupath.ext.omero.core.imageserver.OmeroImageServerBuilder",
+        "uri": "https://omero-prod.camp.thecrick.org/webclient/?show\u003dimage-438845",
+        "args": [
+          "--serverPort",
+          "0",
+          "--numberOfReaders",
+          "5",
+          "--usertype",
+          "REGULAR_USER",
+          "--serverAddress",
+          "",
+          "--pixelAPI",
+          "Ice",
+          "--username",
+          "salgues"
+        ],
+        "metadata": {
+          "name": "RF03_26_KI67_L1_9_Scan1.qptiff [resolution #1]",
+          "width": 32640,
+          "height": 28800,
+          "sizeZ": 1,
+          "sizeT": 1,
+          "channelType": "DEFAULT",
+          "isRGB": false,
+          "pixelType": "UINT8",
+          "levels": [
+            {
+              "downsample": 1.0,
+              "width": 32640,
+              "height": 28800
+            },
+            {
+              "downsample": 2.0,
+              "width": 16320,
+              "height": 14400
+            },
+            {
+              "downsample": 4.0,
+              "width": 8160,
+              "height": 7200
+            },
+            {
+              "downsample": 8.0,
+              "width": 4080,
+              "height": 3600
+            },
+            {
+              "downsample": 16.0,
+              "width": 2040,
+              "height": 1800
+            }
+          ],
+          "channels": [
+            {
+              "name": "DAPI",
+              "color": -16776961
+            },
+            {
+              "name": "Ignore",
+              "color": -256
+            },
+            {
+              "name": "Amylase",
+              "color": -1
+            },
+            {
+              "name": "CK19",
+              "color": -16711936
+            },
+            {
+              "name": "Sample AF",
+              "color": -16777216
+            }
+          ],
+          "pixelCalibration": {
+            "pixelWidth": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "pixelHeight": {
+              "value": 0.4986696877746539,
+              "unit": "µm"
+            },
+            "zSpacing": {
+              "value": 1.0,
+              "unit": "z-slice"
+            },
+            "timeUnit": "SECONDS",
+            "timepoints": []
+          },
+          "magnification": 10.0,
+          "preferredTileWidth": 512,
+          "preferredTileHeight": 512
+        }
+      },
+      "entryID": 12,
+      "randomizedName": "0ed8c687-b908-4722-9b73-06046aa45ddb",
+      "imageName": "RF03_26_KI67_L1_9_Scan1.qptiff [resolution #1]",
+      "metadata": {
+        "project-id": "5651",
+        "project-name": "20260223_RF03_06_CGRPi_day21_L123",
+        "dataset-id": "14012",
+        "dataset-name": "20260223_RF03_06_CGRPi_day21_L123/RF03_26_KI67_L1_9/Scan1"
+      },
+      "tags": []
+    }
+  ]
+}

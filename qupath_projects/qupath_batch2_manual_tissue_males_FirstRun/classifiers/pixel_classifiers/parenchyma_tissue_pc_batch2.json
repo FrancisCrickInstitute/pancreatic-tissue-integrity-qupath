@@ -1,0 +1,200 @@
+{
+  "pixel_classifier_type": "OpenCVPixelClassifier",
+  "metadata": {
+    "inputPadding": 0,
+    "inputResolution": {
+      "pixelWidth": {
+        "value": 15.957430008788926,
+        "unit": "µm"
+      },
+      "pixelHeight": {
+        "value": 15.957430008788926,
+        "unit": "µm"
+      },
+      "zSpacing": {
+        "value": 1.0,
+        "unit": "z-slice"
+      },
+      "timeUnit": "SECONDS",
+      "timepoints": []
+    },
+    "inputWidth": 512,
+    "inputHeight": 512,
+    "inputNumChannels": 3,
+    "outputType": "CLASSIFICATION",
+    "outputChannels": [
+      {
+        "name": "Ignore*",
+        "color": 16776702
+      },
+      {
+        "name": "Parenchyma Tissue",
+        "color": -65281
+      }
+    ],
+    "classificationLabels": {
+      "0": {
+        "name": "Ignore*",
+        "color": [
+          180,
+          180,
+          180
+        ]
+      },
+      "1": {
+        "name": "Parenchyma Tissue",
+        "color": [
+          255,
+          0,
+          255
+        ]
+      }
+    }
+  },
+  "op": {
+    "type": "data.op.channels",
+    "colorTransforms": [
+      {
+        "channelName": "DAPI"
+      },
+      {
+        "channelName": "Ignore"
+      },
+      {
+        "channelName": "Amylase"
+      },
+      {
+        "channelName": "CK19"
+      },
+      {
+        "channelName": "Sample AF"
+      }
+    ],
+    "op": {
+      "type": "op.core.sequential",
+      "ops": [
+        {
+          "type": "op.core.sequential",
+          "ops": [
+            {
+              "type": "op.core.split-merge",
+              "ops": [
+                {
+                  "type": "op.filters.multiscale",
+                  "features": [
+                    "GAUSSIAN"
+                  ],
+                  "sigmaX": 1.0,
+                  "sigmaY": 1.0
+                }
+              ]
+            },
+            {
+              "type": "op.ml.feature-preprocessor",
+              "preprocessor": {
+                "normalizer": {
+                  "offsets": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "scales": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "missingValue": 0.0
+                },
+                "inputLength": 5,
+                "outputLength": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "op.ml.opencv-statmodel",
+          "model": {
+            "class": "ANN_MLP",
+            "statmodel": {
+              "opencv_ml_ann_mlp": {
+                "format": 3,
+                "layer_sizes": [
+                  5,
+                  2
+                ],
+                "activation_function": "SIGMOID_SYM",
+                "f_param1": 1.0,
+                "f_param2": 1.0,
+                "min_val": -0.94999999999999996,
+                "max_val": 0.94999999999999996,
+                "min_val1": -0.97999999999999998,
+                "max_val1": 0.97999999999999998,
+                "training_params": {
+                  "train_method": "RPROP",
+                  "dw0": 0.10000000000000001,
+                  "dw_plus": 1.2,
+                  "dw_minus": 0.5,
+                  "dw_min": 1.1920928955078125e-07,
+                  "dw_max": 50.0,
+                  "term_criteria": {
+                    "epsilon": 0.01,
+                    "iterations": 1000
+                  }
+                },
+                "input_scale": [
+                  0.11858598656692107,
+                  -1.2649266725171495,
+                  0.12293313687148921,
+                  -1.7574773172275189,
+                  0.2555353053051953,
+                  -0.51007236524882738,
+                  0.023666273751738857,
+                  -1.196052993416546,
+                  0.071788908288477615,
+                  -4.7003477872819079
+                ],
+                "output_scale": [
+                  1.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "inv_output_scale": [
+                  1.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "weights": [
+                  [
+                    -0.3603329739240953,
+                    0.332484805101813,
+                    0.049870233829269167,
+                    0.63083192536439725,
+                    -6.4165562075720342,
+                    5.3304586161557115,
+                    0.2508765836878265,
+                    -0.95121744684418297,
+                    -0.6826706343440182,
+                    0.35586123919660079,
+                    1.6996370053505818,
+                    -2.012403978573186
+                  ]
+                ]
+              }
+            }
+          },
+          "requestProbabilities": false
+        },
+        {
+          "type": "op.core.convert",
+          "pixelType": "UINT8"
+        }
+      ]
+    }
+  }
+}

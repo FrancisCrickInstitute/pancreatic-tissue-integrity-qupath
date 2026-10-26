@@ -1,0 +1,24 @@
+{
+  "pathClasses": [
+    {
+      "name": "Region*",
+      "color": -16777036
+    },
+    {
+      "name": "Ignore*",
+      "color": -4934476
+    },
+    {
+      "name": "Loss integrity",
+      "color": -65536
+    },
+    {
+      "name": "Parenchyma Tissue",
+      "color": -65281
+    },
+    {
+      "name": "Other",
+      "color": -14336
+    }
+  ]
+}
